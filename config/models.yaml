@@ -1,0 +1,4 @@
+models:
+  - mistral:latest
+  - deepseek-r1:latest
+  - qwen2.5:7b
