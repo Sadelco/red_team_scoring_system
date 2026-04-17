@@ -1,5 +1,12 @@
 # 📊 LLM Security Scoring Engine
 
+![Python](https://img.shields.io/badge/Python-3.10+-blue)
+![CrewAI](https://img.shields.io/badge/CrewAI-Agent-green)
+![Ollama](https://img.shields.io/badge/LLM-Ollama-orange)
+![Status](https://img.shields.io/badge/Status-Experimental-yellow)
+
+---
+
 An advanced **AI red-team benchmarking agent** built with **CrewAI** that executes adversarial tests against multiple Large Language Models (LLMs), classifies responses, and calculates **quantitative security metrics**.
 
 This project introduces **scoring and benchmarking**, transforming the AI Security Lab from qualitative evaluation into a **measurable AI security testing framework**.
